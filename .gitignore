@@ -9,3 +9,4 @@ CMakeUserPresets.json
 *.exp
 *.lib
 *.lnk
+!/changeresol.exe
