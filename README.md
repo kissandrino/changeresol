@@ -1,4 +1,8 @@
-# ChangeResol
+<p align="center">
+  <img src="res/logo.png" alt="ChangeResol Logo" width="128" />
+</p>
+
+<h1 align="center">ChangeResol</h1>
 
 Ultra-lightweight native Win32 utility for Windows 10/11 that creates application/game shortcuts which temporarily switch your monitor's resolution & refresh rate on launch, and automatically restore the original display settings when the app closes.
 

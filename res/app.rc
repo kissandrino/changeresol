@@ -1,6 +1,8 @@
 #include <winresrc.h>
+#include "../src/resource.hpp"
 
 1 RT_MANIFEST "app.manifest"
+IDI_APP_ICON ICON "app.ico"
 
 VS_VERSION_INFO VERSIONINFO
  FILEVERSION 1,0,0,0
