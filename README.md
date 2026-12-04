@@ -4,6 +4,10 @@
 
 <h1 align="center">ChangeResol</h1>
 
+## Download
+
+Grab the latest standalone `changeresol.exe` from [GitHub Releases](https://github.com/kissandrino/changeresol/releases/latest) (zero dependencies, static CRT, embedded icon).
+
 Ultra-lightweight native Win32 utility for Windows 10/11 that creates application/game shortcuts which temporarily switch your monitor's resolution & refresh rate on launch, and automatically restore the original display settings when the app closes.
 
 ## Features
